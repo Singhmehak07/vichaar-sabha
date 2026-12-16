@@ -17,3 +17,11 @@ Compare this with using the existing equipment desk.
 ```
 
 An idea alone is enough to start. Add your goal, constraints and evidence when available. For private work add "Use only my evidence. No web searches." Without web tools the review relies on supplied material.
+
+## What to expect
+
+Paksh argues for the idea, Vipaksh challenges it and the Strategist compares alternatives. They research separately. After three exchanges the Judge checks the evidence and decides whether another question could change the outcome. The hearing stops after at most 15 exchanges.
+
+The reply starts with **BUILD**, **PILOT**, **VALIDATE**, **PIVOT**, **REJECT** or **INSUFFICIENT EVIDENCE**. It explains the strongest objection, what changed, the best alternative and what could change the decision.
+
+Ask "Show the questions and answers", "Which facts could you verify?" or "Why did the alternative lose?" in the same chat. The agent uses the available hearing record. Agents may share model biases, so check decisive sources before acting.

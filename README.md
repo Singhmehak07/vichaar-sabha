@@ -40,16 +40,21 @@ Open a **new chat in the same project**. Use `$vichaar-sabha` in [Codex](https:/
 
 ```text
 $vichaar-sabha Should our club rent out a donated camera?
-We need to cover $40 in weekly fixed costs. Each rental brings in $10
+We need to cover US$40 in weekly fixed costs. Each rental brings in $10
 and costs $2. We can handle at most four rentals a week.
 Use only these figures. No web searches.
 ```
 
 **Illustrative reply**
 
-> **I’d skip the rental service at this price.** Even if every slot sells, four rentals contribute 4 × ($10 − $2) = $32. That leaves an $8 weekly shortfall.
+> **I’d skip the rental service at this price.** Even a fully booked week leaves the club US$8 short.
 >
-> At four completed rentals, you need at least $12 each to break even. Whether anyone will pay that price remains unknown.
+> **How the numbers work**
+>
+> - Using your figures, a student pays US$10 each time. The club spends US$2 on that rental, leaving US$8 to pay the weekly bills.
+> - Four rentals leave US$32. Your bills are US$40 a week. More people joining the waiting list won’t close the gap because you can only rent the camera four times.
+>
+> **What could change this?** At US$12 per rental, the club would just cover its bills if all four slots sold. We don’t know whether students would pay that much.
 
 ### Example 2 · Research the competition
 
@@ -58,6 +63,17 @@ Use only these figures. No web searches.
 Check what existing public services already offer. Compare a new app with QR codes
 and the current reporting process. Cite primary sources and flag gaps in local coverage.
 ```
+
+**Illustrative reply**
+
+> **Check how the site handles complaints before building another app.** The biggest question is whether a new report would reach someone who can act on it.
+>
+> **What the research shows**
+>
+> - The [official Swachhata app listing](https://play.google.com/store/apps/details?id=com.ichangemycity.swachhbharat) says people can report a location and see a photo after staff mark the complaint resolved. Those features already exist.
+> - The same listing says people can reopen a complaint. That gives visitors a way to challenge a poor cleanup. It doesn’t tell us how often staff respond at your site.
+>
+> **What to check next** — Ask the site manager to walk you through the last litter complaint. If it reached the right team but nobody was available to clean up, a faster reporting app alone would leave that problem in place.
 
 ### Example 3 · Review a project without web searches
 
@@ -82,11 +98,7 @@ The first three agents research separately before sharing their findings. After 
 
 ## What the verdict means
 
-You get a short answer in everyday language. It explains what to do, why, and one practical next step when useful. Ask for the full debate or evidence if you want more detail.
-
-For example, a question about using a browser to sense movement through Wi-Fi might get this reply:
-
-> **I’d skip the browser app.** A normal browser can’t read the detailed Wi-Fi signals this approach needs. If your goal is to turn on the lights when someone enters a room, a simple motion sensor is an easier option.
+The first reply gives you a recommendation and the evidence behind it. You can see where facts came from, how costs add up and what remains uncertain. The examples above show how the same approach works with your own numbers or with public sources.
 
 The Judge uses six decisions behind the scenes.
 

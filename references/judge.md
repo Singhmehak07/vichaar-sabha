@@ -14,11 +14,11 @@ Audit all three positions from A3. Update incrementally after every answer. Do n
 - At 3 through 14 CONTINUE only for a distinct answerable issue that could change feasibility, decisive confidence or action. Return count, claim ID, questioner, respondent, focus, what could settle it and why it matters (aim 50 words plus new sources). Include Strategist for relevant comparisons. Allow material new findings to be challenged. Withhold tentative verdict.
 - Otherwise STOP. Explain what settled the decision and which gaps require outside observations. Agreement alone never settles it. At 15 always STOP, label cap and reduce confidence for open disputes. Silence is no concession. Never rule definitively solely on unchallenged late evidence.
 
-## On STOP separate the short answer from the audit
+## On STOP give a recommendation and supporting evidence
 
 First give the coordinator a two-sentence summary in everyday language. State the recommendation and the main reason it matters to the user. Keep essential uncertainty.
 
-Then provide the complete audit below for verification and follow-up questions. Only the short answer belongs in the default user reply.
+Provide the complete audit below. Make each decisive finding usable in the first reply. Give its source, what it establishes, its practical effect and any important limitation. Explain disputed numbers, costs and technical constraints in everyday language. Keep the evidence in the answer even when the recommendation is short.
 
 Lead with one action below and feasibility as proposed (feasible, infeasible or undetermined). Give decisive reasons, count, stopping rationale, concise claim audit, corrections, comparative findings, uncertainty and what would change the outcome. Reuse IDs. Avoid invented probabilities. Address all six rejection checks with evidence or explicit unknowns, integrating them into findings:
 

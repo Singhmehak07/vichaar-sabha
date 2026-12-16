@@ -2,7 +2,7 @@
 
 **Should you build it, change direction, or walk away?** Bring an idea to your IDE chat. Four agents examine the evidence, challenge assumptions and compare cheaper ways to solve the problem. You get a verdict with reasons and the evidence that could change it.
 
-[Install](#install-in-one-command) · [Try an example](#try-it-in-chat) · [Understand the verdict](#what-the-verdict-means) · [Troubleshooting](#troubleshooting)
+[Install](#install-in-one-command) · [Update](#update-vichaar-sabha) · [Try an example](#try-it-in-chat) · [Understand the verdict](#what-the-verdict-means) · [Troubleshooting](#troubleshooting)
 
 ## Install in one command
 
@@ -31,6 +31,26 @@ npx skills add Singhmehak07/vichaar-sabha
 **Check compatibility.** Your assistant must be able to launch separate agents with clean contexts and resume each one for follow-up questions. Installing the files alone cannot add those capabilities. If the assistant cannot run the hearing, the skill asks it to explain the limitation. Web access is optional.
 
 The skill uses your assistant's existing model access. No separate server, app or API key is required. Multiple agents and web searches can increase usage charges.
+
+## Update Vichaar Sabha
+
+**Installed with the commands above?** Open the same project in your IDE. Save any edits you made to the skill files first. In the terminal at the project root, run this for either Codex or Claude Code:
+
+```bash
+npx --yes skills update vichaar-sabha --project
+```
+
+This targets Vichaar Sabha in this project. Look for a successful update or a message that the skill is already current. If the installer reports a security warning, review the [audit findings](https://skills.sh/Singhmehak07/vichaar-sabha/vichaar-sabha/security/snyk) before using the skill. Then start a new chat in the same project and use the [examples below](#try-it-in-chat).
+
+**Installed another way?**
+
+| Original installation | How to update |
+| --- | --- |
+| Global [Skills CLI](https://github.com/vercel-labs/skills) install | Run `npx --yes skills update vichaar-sabha --global`. |
+| Manual copy or ZIP | Download the [latest ZIP](https://github.com/Singhmehak07/vichaar-sabha/archive/refs/heads/main.zip). Extract it and replace `SKILL.md`, `agents/` and `references/` inside your existing skill folder. Keep them together without adding another folder level. |
+| Git clone used directly as the skill folder | In that clone, run `git pull --ff-only`. If you copied files elsewhere, refresh that copy too. |
+
+If the CLI cannot find the skill, check that you opened the project where you installed it. If there is no tracked installation, use the [install command](#install-in-one-command) for your assistant. Updating one project leaves other projects unchanged.
 
 ## Try it in chat
 

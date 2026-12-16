@@ -23,12 +23,12 @@ Default to web. Use record-only for restrictions, unsafe queries or unavailable 
 
 ## Hearing
 
-Spawn [Paksh and Vipaksh](references/counsel.md) separately and [Strategist](references/strategist.md) in parallel via collaboration.spawn_agent with fork_turns="none". Keep notes isolated. Wait for all openings before sharing. Check IDs and assumptions. Maintain one append-only public record of claims, sources, comparisons, corrections and numbered exchanges. Link duplicate sources without erasing conflicting interpretations.
+Spawn [Paksh and Vipaksh](counsel.md) separately and [Strategist](strategist.md) in parallel via collaboration.spawn_agent with fork_turns="none". Keep notes isolated. Wait for all openings before sharing. Check IDs and assumptions. Maintain one append-only public record of claims, sources, comparisons, corrections and numbered exchanges. Link duplicate sources without erasing conflicting interpretations.
 
 Resume via collaboration.followup_task. Track IDs seen per agent. Send active participants only unseen relevant claims, comparators, source details, objections and corrections plus exact pending question. Expand context on demand or when omissions could bias a turn. Never broadcast transcripts or repeat briefs.
 
 1. Vipaksh questions Paksh, Paksh questions Vipaksh, then Vipaksh questions Strategist on the strongest comparator. Request question and response separately. Count distinct answered pairs only. Explained unknowns count.
-2. After A3 spawn [Judge](references/judge.md) with fork_turns="none", the same initial packet plus originals and entire public record once. After each further answer send that Judge all additions only. Log each checkpoint.
+2. After A3 spawn [Judge](judge.md) with fork_turns="none", the same initial packet plus originals and entire public record once. After each further answer send that Judge all additions only. Log each checkpoint.
 3. CONTINUE means relay focus and evidence to assigned participants for one more pair, then repeat checkpoint. STOP ends questioning immediately. Enforce 15 maximum. Advance automatically. Never stop to save tokens.
 4. Retry only missing or invalid parts once. If isolation, continuity or completeness fails, report gaps without simulating roles or issuing a verdict.
 

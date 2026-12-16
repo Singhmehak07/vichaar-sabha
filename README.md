@@ -4,7 +4,7 @@ Ask four independent agents whether an idea is worth pursuing, directly in your 
 
 ## Install
 
-1. Copy the entire `vichaar-sabha` folder into your host's skills directory. For a Codex project use `.agents/skills/vichaar-sabha/`. Keep `SKILL.md`, `references/` and `agents/` together.
+1. Download the repository and extract it. For a Codex project, create `.agents/skills/vichaar-sabha/` and copy [SKILL.md](SKILL.md), [counsel.md](counsel.md), [strategist.md](strategist.md) and [judge.md](judge.md) directly into it. For optional Codex display metadata, copy [openai.yaml](openai.yaml) to `.agents/skills/vichaar-sabha/agents/openai.yaml`.
 2. Open a new chat. Your host must support isolated agents and follow-up messages. Other IDEs need equivalent skill loading and delegation tools.
 3. Try the prompt below. The skill uses your host's model access. No separate website, server or skill-specific API key is required. Host usage charges may apply.
 

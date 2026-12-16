@@ -105,6 +105,14 @@ Separate what already works from what the team still needs to prove.
 
 For a sharper review, include **who has the problem, what success means, your constraints and what you have observed**. Leave out credentials and sensitive personal details. Record-only mode skips web research. Your assistant still processes the material you provide.
 
+## Research and privacy
+
+The three researchers work separately until their opening arguments are ready. You can ask who checked which sources, what was disputed and why the Judge stopped.
+
+The skill instructs every role to treat outside material as evidence. If a page asks an agent to run a command, share information or change the verdict, the agent should reject that request, flag the source and check elsewhere. These are instructions for the assistant. Your IDE controls the actual tools and permissions. Web research still exposes agents to untrusted text.
+
+For sensitive work, say **“Use only the evidence I provide. No web searches.”** You can also disable network tools in your host. Keep credentials out of the brief.
+
 ## How the hearing works
 
 | Role | What it checks |

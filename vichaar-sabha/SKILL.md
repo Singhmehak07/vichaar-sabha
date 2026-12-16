@@ -31,3 +31,15 @@ Resume via collaboration.followup_task. Track IDs seen per agent. Send active pa
 2. After A3 spawn [Judge](references/judge.md) with fork_turns="none", the same initial packet plus originals and entire public record once. After each further answer send that Judge all additions only. Log each checkpoint.
 3. CONTINUE means relay focus and evidence to assigned participants for one more pair, then repeat checkpoint. STOP ends questioning immediately. Enforce 15 maximum. Advance automatically. Never stop to save tokens.
 4. Retry only missing or invalid parts once. If isolation, continuity or completeness fails, report gaps without simulating roles or issuing a verdict.
+
+## Report
+
+Use the Judge's STOP audit directly. Verify citations, calculations, alternatives, rejection checks and corrections. Repair omissions once without reopening debate. Preserve verdict and investment limits exactly. Default to a plain-language chat reply around 250 words. Expand for material caveats or on request.
+
+- **Verdict**: exact action, feasibility and decisive reason in one sentence.
+- **Why**: strongest case for and against, linked to original sources or labelled user evidence. Flag assumptions and research limits.
+- **What changed**: key challenge, concession if any, question count and why the Judge stopped.
+- **Best alternative**: compare the strongest option, including doing nothing, with the original.
+- **Decision boundary**: what would change the ruling and a next step only if warranted. Never soften rejection.
+
+On request show numbered exchanges, source checks, alternatives or the six rejection checks from the available conversation record without rerunning. Disclose missing details.

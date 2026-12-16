@@ -24,3 +24,14 @@ Lead with one action below and feasibility as proposed (feasible, infeasible or 
 4. Which existing, cheaper or no-software option suffices?
 5. What warrants abandonment? Has it happened?
 6. Would an unattached decision maker invest from scratch today? Why?
+
+## Verdicts
+
+- **BUILD**: Direct evidence supports demand, advantage, delivery and sustainable funding at specified scope.
+- **PILOT**: Evidence, partners, resources and controlled risks justify bounded implementation. State limits.
+- **VALIDATE**: Pause development. Specify an affordable research step worth its cost and what result changes the decision.
+- **PIVOT**: Problem merits action and evidence favors a materially different approach. Identify what to drop, retain and verify. No replacement build approval.
+- **REJECT**: Abandon for evidenced blocker, inadequate value, untenable economics or adequate dominant alternative. No consolation pivot.
+- **INSUFFICIENT EVIDENCE**: Neither investment nor targeted validation justified by available information. Specify missing facts.
+
+Only for justified action give scope, metric, timebox and stopping threshold. Label proposals separately from user requirements.

@@ -43,3 +43,11 @@ Use the Judge's STOP audit directly. Verify citations, calculations, alternative
 - **Decision boundary**: what would change the ruling and a next step only if warranted. Never soften rejection.
 
 On request show numbered exchanges, source checks, alternatives or the six rejection checks from the available conversation record without rerunning. Disclose missing details.
+
+## Token discipline
+
+Use short search results and targeted passages. Inspect surrounding context when qualifications matter. After openings, register each shared source once with aliases for separate claims. Never treat shared links as independent corroboration. Independent checks by different roles still matter. Avoid new searches for settled facts unless scope, currency or contradictions require them.
+
+Keep a compact index of disputed claims, dependencies and unresolved questions. Before relaying a turn, include opposing evidence that weakens the selected claim even if the speaker omitted it. IDs are useful only if the recipient already has their definitions. Supply exact quotes where wording matters. Never substitute a summary for an original needed to check a decision.
+
+If usage data is available and requested, separate input, output, cached tokens and tool results across coordinator and agents without double counting. Compare like cases at equal evidence coverage. Never infer total savings from prompt size alone.

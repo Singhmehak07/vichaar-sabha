@@ -47,9 +47,9 @@ Use only these figures. No web searches.
 
 **Illustrative reply**
 
-> **REJECT under the current terms.** Even if every slot sells, four rentals contribute 4 × ($10 − $2) = $32. That leaves an $8 weekly shortfall.
+> **I’d skip the rental service at this price.** Even if every slot sells, four rentals contribute 4 × ($10 − $2) = $32. That leaves an $8 weekly shortfall.
 >
-> **What could change the verdict?** At four completed rentals, you need at least $12 each to break even. Whether anyone will pay that price remains unknown.
+> At four completed rentals, you need at least $12 each to break even. Whether anyone will pay that price remains unknown.
 
 ### Example 2 · Research the competition
 
@@ -81,6 +81,14 @@ For a sharper review, include **who has the problem, what success means, your co
 The first three agents research separately before sharing their findings. After **three answered questions**, the Judge checks the record and decides after each answer whether another exchange could change the decision. The limit is **15 questions**. The Judge can stop while people still disagree, especially when only a field test or customer data can settle the issue.
 
 ## What the verdict means
+
+You get a short answer in everyday language. It explains what to do, why, and one practical next step when useful. Ask for the full debate or evidence if you want more detail.
+
+For example, a question about using a browser to sense movement through Wi-Fi might get this reply:
+
+> **I’d skip the browser app.** A normal browser can’t read the detailed Wi-Fi signals this approach needs. If your goal is to turn on the lights when someone enters a room, a simple motion sensor is an easier option.
+
+The Judge uses six decisions behind the scenes.
 
 | Verdict | What to do |
 | --- | --- |

@@ -32,17 +32,19 @@ Resume via collaboration.followup_task. Track IDs seen per agent. Send active pa
 3. CONTINUE means relay focus and evidence to assigned participants for one more pair, then repeat checkpoint. STOP ends questioning immediately. Enforce 15 maximum. Advance automatically. Never stop to save tokens.
 4. Retry only missing or invalid parts once. If isolation, continuity or completeness fails, report gaps without simulating roles or issuing a verdict.
 
-## Report
+## First reply in chat
 
-Use the Judge's STOP audit directly. Verify citations, calculations, alternatives, rejection checks and corrections. Repair omissions once without reopening debate. Preserve verdict and investment limits exactly. Default to a plain-language chat reply around 250 words. Expand for material caveats or on request.
+Verify the Judge's audit, including citations, calculations, alternatives, corrections and rejection checks. Repair omissions once. Keep the audit for follow-ups. Write a fresh answer in the user's language for someone unfamiliar with the technology.
 
-- **Verdict**: exact action, feasibility and decisive reason in one sentence.
-- **Why**: strongest case for and against, linked to original sources or labelled user evidence. Flag assumptions and research limits.
-- **What changed**: key challenge, concession if any, question count and why the Judge stopped.
-- **Best alternative**: compare the strongest option, including doing nothing, with the original.
-- **Decision boundary**: what would change the ruling and a next step only if warranted. Never soften rejection.
+Default to 2 to 4 short sentences, usually 40 to 80 words, at most 100 unless the user requests detail or an essential caveat requires more. Use one short paragraph or two. No report headings, nested lists or tables.
 
-On request show numbered exchanges, source checks, alternatives or the six rejection checks from the available conversation record without rerunning. Disclose missing details.
+1. Start with the recommendation in everyday words. Preserve the exact decision and limits. For example, VALIDATE means "Hold off on building until you check demand." Never soften REJECT or turn uncertainty into rejection.
+2. Explain the single deciding reason in terms of what the user wants to accomplish. Mention a crucial unknown if it could change the answer. Link any required citations inline.
+3. If warranted, give one concrete next step or simpler alternative. Stop there.
+
+Omit debate mechanics, agent names, question counts, internal IDs, product catalogs and jargon. Translate necessary technical terms into their practical effect. Before sending, cut anything the reader does not need to make this decision.
+
+When asked for more, answer the specific follow-up using the available record. Provide the full verdict label, exchanges, sources, comparisons or rejection checks on request. Disclose missing details.
 
 ## Token discipline
 
